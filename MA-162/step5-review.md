@@ -53,6 +53,7 @@
 | AC-9 SuperAdmin only | MA-163 FR-7; MA-166 FR-7 |
 | AC-10 hidden from app, never charged, swept or refunded | MA-163 FR-6 |
 | AC-11 double-click records one sale | MA-163 FR-2; MA-166 FR-4 |
+| AC-12 Credit sales reported as unpaid; any Orders-page admin marks paid (D13, D14; added 2026-12-15) | MA-163 FR-8–FR-10; MA-166 FR-5, FR-6a |
 
 - [x] **No uncovered behaviour.**
   - The mobile app needs no change, because D9 is enforced server-side (MA-163 FR-6).
@@ -66,7 +67,8 @@
 #### Open questions carried to human review
 
 1. ~~MA-164 Q1~~ **Resolved 2026-12-15 (D12):** offline sales are allowed when app selling is switched off. They check `on_hand − reserved`, and no false low-stock event fires (commit `ca6e2b6`).
-2. **MA-163 Q1, Q2 (non-blocking).** Retroactive GST for offline sales once MA-159 ships; "unpaid" reporting for Credit sales.
+2. ~~MA-163 Q2~~ **Resolved 2026-12-15 (D13, D14):** Credit sales are reportable as unpaid, and any Orders-page admin can mark them paid. Mark-unpaid is SuperAdmin-only, following D6.
+3. **MA-163 Q1 (Finance, non-blocking):** when MA-159 ships, should GST be filled in for offline sales recorded before it?
 
 #### Process note
 
