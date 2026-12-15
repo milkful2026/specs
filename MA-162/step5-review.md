@@ -65,7 +65,7 @@
 
 #### Open questions carried to human review
 
-1. **MA-164 Q1 (product owner).** Should an offline sale be allowed for a product whose app selling is switched off? The specs currently block it.
+1. ~~MA-164 Q1~~ **Resolved 2026-12-15 (D12):** offline sales are allowed when app selling is switched off. They check `on_hand − reserved`, and no false low-stock event fires (commit `ca6e2b6`).
 2. **MA-163 Q1, Q2 (non-blocking).** Retroactive GST for offline sales once MA-159 ships; "unpaid" reporting for Credit sales.
 
 #### Process note
